@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COMMERCEPILOT — logo concepts</title>
+  <style>
+    :root { color-scheme: light; font-family: Inter, "Segoe UI", Arial, sans-serif; color: #1c1917; background: #fafaf9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1280px; margin: auto; padding: 40px 32px; }
+    .eyebrow { margin: 0 0 10px; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #736650; }
+    h1 { margin: 0; font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.1; letter-spacing: -.045em; }
+    .intro { max-width: 720px; color: #57534e; font-size: 14px; line-height: 1.7; }
+    .concepts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 28px 0 20px; }
+    article { min-width: 0; overflow: hidden; border: 1px solid #ded9d0; border-radius: 20px; background: #fff; }
+    .concept-label { min-height: 60px; padding: 17px 20px; display: flex; align-items: center; justify-content: space-between; gap: 8px; border-bottom: 1px solid #ede9e3; }
+    h2 { font-size: 14px; font-weight: 600; margin: 0; }
+    .badge { color: #77500c; background: #f7ecd5; padding: 5px 8px; border-radius: 6px; font-size: 10px; white-space: nowrap; }
+    .symbol { display: grid; place-items: center; height: 152px; }
+    .symbol img { width: 148px; height: 148px; object-fit: contain; }
+    .lockup { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 56px; padding: 8px 12px; }
+    .lockup img { width: 38px; height: 38px; object-fit: contain; }
+    .wordmark { font-size: 14px; letter-spacing: .025em; font-weight: 650; white-space: nowrap; }
+    .dark { color: #fafaf9; background: #1c1917; }
+    .dark img { filter: brightness(0) invert(1); }
+    .scale { display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding: 12px 20px; border-top: 1px solid #ede9e3; color: #78716c; font-size: 11px; }
+    .scale div { display: flex; gap: 16px; align-items: center; }
+    .scale img { object-fit: contain; }
+    .description { margin: 0; padding: 0 20px 20px; color: #57534e; font-size: 12px; line-height: 1.65; }
+    .recommendation { background: #f1ecdf; border: 1px solid #e5ddca; border-radius: 12px; padding: 15px 20px; margin: 0 0 28px; font-size: 13px; line-height: 1.7; }
+    .applications { display: grid; grid-template-columns: minmax(0, 1fr) 375px; gap: 24px; }
+    .context { padding: 20px; }
+    .context p { margin: 6px 0 18px; font-size: 12px; color: #57534e; line-height: 1.6; }
+    .desktop-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-block: 1px solid #e7e5e4; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 6px; min-width: 0; }
+    .brand img { width: 42px; height: 42px; object-fit: contain; }
+    .desktop-header .wordmark { font-size: 16px; }
+    .nav { display: flex; align-items: center; gap: 18px; color: #57534e; font-size: 12px; white-space: nowrap; }
+    .nav span { display: inline-flex; align-items: center; min-height: 44px; }
+    .mobile-context { padding: 0; }
+    .mobile-label { padding: 18px 20px; border-bottom: 1px solid #e7e5e4; }
+    .mobile-header { padding: 8px 20px 0; }
+    .mobile-header .brand { min-height: 44px; }
+    .mobile-header .wordmark { font-size: 15px; }
+    .mobile-header .nav { justify-content: space-between; gap: 12px; }
+    .mobile-header .nav span { min-width: 44px; }
+    .mobile-copy { padding: 15px 20px; background: #f5f3ee; color: #57534e; font-size: 12px; line-height: 1.7; }
+    .note { margin: 20px 0 0; color: #78716c; font-size: 11px; line-height: 1.7; }
+    @media (max-width: 1050px) { .applications { grid-template-columns: 1fr; } .mobile-context { max-width: 375px; } }
+    @media (max-width: 900px) { .concepts { grid-template-columns: 1fr; } }
+    @media (max-width: 760px) { main { padding: 28px 16px; } .concepts { grid-template-columns: 1fr; } .symbol { height: 160px; } .wordmark { font-size: 15px; } .desktop-context { display: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">COMMERCEPILOT / Identity exploration</p>
+    <h1>A mark that feels like us</h1>
+    <p class="intro">Three starting directions for a simple, recognisable identity. Built to sit beside products, services and independent shops. Concepts only — the live site is unchanged.</p>
+    <section class="concepts" aria-label="Three logo directions">
+      <article aria-labelledby="concept-a">
+        <div class="concept-label"><h2 id="concept-a">A — Connected C/P</h2><span class="badge">Recommended</span></div>
+        <div class="symbol"><img src="concept-a-connected-cp.png" alt="Open C connected visually to a rounded P"></div>
+        <div class="lockup"><img src="concept-a-connected-cp.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div>
+        <div class="lockup dark"><img src="concept-a-connected-cp.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div>
+        <div class="scale"><span>16 / 24 / 32 px frames</span><div><img src="concept-a-connected-cp.png" width="16" height="16" alt="A at 16 pixels"><img src="concept-a-connected-cp.png" width="24" height="24" alt="A at 24 pixels"><img src="concept-a-connected-cp.png" width="32" height="32" alt="A at 32 pixels"></div></div>
+        <p class="description">The strongest link to our name. Rounded and approachable, without locking the identity to one type of seller.</p>
+      </article>
+      <article aria-labelledby="concept-b">
+        <div class="concept-label"><h2 id="concept-b">B — Open portal</h2></div>
+        <div class="symbol"><img src="concept-b-open-portal.png" alt="Two complementary rounded forms create an open square"></div>
+        <div class="lockup"><img src="concept-b-open-portal.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div>
+        <div class="lockup dark"><img src="concept-b-open-portal.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div>
+        <div class="scale"><span>16 / 24 / 32 px frames</span><div><img src="concept-b-open-portal.png" width="16" height="16" alt="B at 16 pixels"><img src="concept-b-open-portal.png" width="24" height="24" alt="B at 24 pixels"><img src="concept-b-open-portal.png" width="32" height="32" alt="B at 32 pixels"></div></div>
+        <p class="description">A connection-first identity. Strong shape, but less specific to our name and more likely to read as a generic tech symbol.</p>
+      </article>
+      <article aria-labelledby="concept-c">
+        <div class="concept-label"><h2 id="concept-c">C — Forward</h2></div>
+        <div class="symbol"><img src="concept-c-direction.png" alt="A curved C ends in an upward directional form"></div>
+        <div class="lockup"><img src="concept-c-direction.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div>
+        <div class="lockup dark"><img src="concept-c-direction.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div>
+        <div class="scale"><span>16 / 24 / 32 px frames</span><div><img src="concept-c-direction.png" width="16" height="16" alt="C at 16 pixels"><img src="concept-c-direction.png" width="24" height="24" alt="C at 24 pixels"><img src="concept-c-direction.png" width="32" height="32" alt="C at 32 pixels"></div></div>
+        <p class="description">The most energetic route. Simple at small sizes, but could be mistaken for a refresh or growth icon.</p>
+      </article>
+    </section>
+    <p class="recommendation"><strong>My pick: A</strong> — refine the C/P relationship and optical spacing into a clean vector. Keep the wordmark legible and the icon quiet. No splash screen, shopping-bag cliché or decorative full stop.</p>
+    <section class="applications" aria-label="Recommended concept in header studies">
+      <article class="context desktop-context">
+        <h2>Desktop header study — A</h2><p>Same clear destinations. The logo supports navigation instead of competing with it.</p>
+        <div class="desktop-header"><div class="brand"><img src="concept-a-connected-cp.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div><div class="nav" aria-label="Static navigation preview"><span>Buy</span><span>Sell</span><span>Account</span><span>Cart (0)</span></div></div>
+        <p class="note">Static layout study, not clickable navigation or a screenshot of the live storefront.</p>
+      </article>
+      <article class="mobile-context">
+        <h2 class="mobile-label">Mobile header study — A</h2>
+        <div class="mobile-header"><div class="brand"><img src="concept-a-connected-cp.png" alt=""><span class="wordmark">COMMERCEPILOT</span></div><div class="nav" aria-label="Static mobile navigation preview"><span>Buy</span><span>Sell</span><span>Account</span><span>Cart (0)</span></div></div>
+        <div class="mobile-copy">Two compact rows leave room for the full name and visible account access. No overlapping labels or hidden cart.</div>
+      </article>
+    </section>
+    <p class="note">AI-generated raster concepts, not finished SVGs or trademark-cleared assets. White versions are CSS silhouette previews. Icon samples include the original transparent padding, so the visible marks are smaller than the labelled frames. System-font fallback may be used. Final outline, spacing, colour, font licensing and small-size exports remain to be refined after direction selection.</p>
+  </main>
+</body>
+</html>
